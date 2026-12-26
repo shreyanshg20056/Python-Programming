@@ -1,15 +1,11 @@
 class Student:
     """
-    This is a class student to manage student information and activities
+    This is a class Student to manage student information and activities. 
     """
-    pass
 
 s1 = Student()
 s2 = Student()
 
-# Doc Strings
-# It is used for check information of the class
+# Doc Stringa=> __doc__
 print(Student.__doc__)
-
-# help() also do the same work as __doc__
 print(help(Student))
