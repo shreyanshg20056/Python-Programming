@@ -1,77 +1,24 @@
-x = int(input())
-# if x<0:
-#   x = -x
-#   print(x)
-#   a = (x // 10)//10
-#   b = (x // 10)%10
-#   c = x % 10
-#   print(c * 100 + b * 10 + a)
-# else:
-#   a = (x // 10)//10
-#   b = (x // 10)%10
-#   c = x % 10
-#   print(c * 100 + b * 10 + a)
+s = []
+t = []
+gcd = 0
+n,m = map(int,input("Enter:").split())
 
-# a = x // 10
-# b = x % 10
-# print(b * 10 + a)
-# x = -x
-# a = x // 10
-# b = x % 10
-# resul = - (b * 10 + a)
-# print(resul)
+for i in range(1,n+1):
+  if n%i==0 and i <=n:
+    s.append(i)
 
-# a = (((x // 100)//10)//10)//10
-# b = (((x // 100)//10)//10)%10
-# c = (((x // 10)//10)//10)%10
-# d = ((x // 10) // 10)%10
-# e = (x // 10) % 10 
-# f = x % 10
-# result2 = f * 100000 * 10000 + d * 1000 + c * 100 + b * 10 + a
-# print(result2)
+for i in range(1,m+1):
+ if m%i==0 and i <=m:
+  t.append(i)
 
-        # if x <= -100 and x > -1000:
-        #     x = -x
-        #     a = (x // 10)//10
-        #     b = (x // 10)%10
-        #     c = x % 10
-        #     result1 = -(c * 100 + b * 10 + a)
-        #     return result1
-        # elif x == 1:
-        #     return 1
-        # elif x >=10 and x<100:
-        #     a = x // 10
-        #     b = x % 10
-        #     result = b * 10 + a
-        #     return result
-        # elif x <= -10 and x>-100 :
-        #     x = -x
-        #     a = x // 10
-        #     b = x % 10
-        #     resul = - (b * 10 + a)
-        #     return resul
-        # elif x < 1000000 and x >= 100000:
-        #     a = (((x // 100)//10)//10)//10
-        #     b = (((x // 100)//10)//10)%10
-        #     c = (((x // 10)//10)//10)%10
-        #     d = ((x // 10) // 10)%10
-        #     e = (x // 10) % 10 
-        #     f = x % 10
-        #     result2 = f * 100000 * 10000 + d * 1000 + c * 100 + b * 10 + a    
-        #     return result2 
-        # elif x > -1000000 and x <= -100000:
-        #     x = -x
-        #     a = (((x // 100)//10)//10)//10
-        #     b = (((x // 100)//10)//10)%10
-        #     c = (((x // 10)//10)//10)%10
-        #     d = ((x // 10) // 10)%10
-        #     e = (x // 10) % 10 
-        #     f = x % 10
-        #     result2 = -(f * 100000 * 10000 + d * 1000 + c * 100 + b * 10 + a)    
-        #     return result2 
-        # else:
-        #     a = (x // 10)//10
-        #     b = (x // 10)%10
-        #     c = x % 10
-        #     result2 = c * 100 + b * 10 + a
-        #     return result2
+s = set(s)
+t = set(t)
+b = s.intersection(t)
+b = list(b)
+max = b[0]
+print(f"The Greatest Common Divisor Of {n}:")
+for i in b:
+  if i>max:
+    max = i
+
+print(max)

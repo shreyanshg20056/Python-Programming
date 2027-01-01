@@ -1,0 +1,1 @@
+print(Student_Information.__dict__())
